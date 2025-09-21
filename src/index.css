@@ -1,0 +1,59 @@
+/* Reset and Base Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+:root {
+  --bg-primary: #fefefe; /* Pure white */
+  --bg-secondary: #f8f6f3; /* Warm white */
+  --bg-tertiary: #3c2415; /* Chocolate brown */
+  --text-primary: #2c1810; /* Dark chocolate */
+  --text-secondary: #5d4037; /* Medium chocolate */
+  --text-light: #fefefe; /* White */
+  --accent-color: #8b4513; /* Saddle brown */
+  --accent-secondary: #a0522d; /* Sienna */
+  --accent-tertiary: #6b4423; /* Dark chocolate */
+  --border-color: rgba(139, 69, 19, 0.2); /* Saddle brown with opacity */
+  --shadow: rgba(44, 24, 16, 0.15); /* Dark chocolate shadow */
+  --card-bg: #fefefe; /* White */
+  --nav-bg: rgba(254, 254, 254, 0.95); /* White with opacity */
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  line-height: 1.6;
+  color: var(--text-primary);
+  background-color: var(--bg-primary);
+  overflow-x: hidden;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Animation Classes */
+.fade-in {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.6s ease;
+}
+
+.fade-in.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Smooth scrolling for older browsers */
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
